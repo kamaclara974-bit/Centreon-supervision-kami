@@ -33,4 +33,4 @@ Les échanges entre le serveur Centreon et la machine supervisée sont bien visi
 J'ai rédigé le tutoriel d'installation de la version 25.10, en mettant à jour l'ancien support 24.04 à la demande de mon formateur.
 
 ## Compétences mises en œuvre
-Administration de serveurs Linux, supervision, SNMP, diagnostic et résolution d'incidents, rédaction de documentation technique. /s
+Administration de serveurs Linux, supervision, SNMP, diagnostic et résolution d'incidents, rédaction de documentation technique.
